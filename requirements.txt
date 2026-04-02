@@ -1,0 +1,7 @@
+streamlit
+pytesseract
+pickle
+sklearn
+PIL
+cv2
+re
