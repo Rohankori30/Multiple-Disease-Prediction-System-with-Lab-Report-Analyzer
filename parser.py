@@ -29,8 +29,8 @@ def detect_abnormalities(data):
         "Cholesterol": (125, 200),
         "Hemoglobin": (12, 17),
         "BMI": (18.5, 24.9),
-        "WBC": (4000, 11000),
-        "Platelet Count": (150000, 450000)
+        "WBC": (4, 10),
+        "Platelets": (150, 450)
     }
 
     for key, value in data.items():

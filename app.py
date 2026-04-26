@@ -27,7 +27,7 @@ with st.sidebar:
 if (selected == 'Lab Report Analyzer'):
     st.title("🧪 Smart Lab Report Analyzer")
 
-    uploaded_file = st.file_uploader("Upload Lab Report", type=["jpg", "png", "pdf"])
+    uploaded_file = st.file_uploader("Upload Lab Report", type=["jpg", "png"])
 
     if uploaded_file:
         from ocr_utils import extract_text
@@ -48,7 +48,7 @@ if (selected == 'Lab Report Analyzer'):
         score = health_score(abnormalities)
         st.metric("Health Score", score)
         st.progress(score/100)
-        
+           
          
 # Diabetes Prediction Page
 if(selected == 'Diabetes Prediction'):
